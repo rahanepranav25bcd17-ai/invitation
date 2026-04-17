@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Siya's Food's & General - Grand Opening</title>
+    <style>
+        :root {
+            --maroon: #800000;
+            --gold: #d4af37;
+            --cream: #fffdf5;
+        }
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #fdf2e9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            text-align: center;
+        }
+        .card {
+            background: var(--cream);
+            width: 95%;
+            max-width: 450px;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+            border: 2px solid var(--gold);
+            overflow: hidden;
+            padding-bottom: 25px;
+        }
+        .header {
+            background: var(--maroon);
+            color: var(--gold);
+            padding: 15px;
+            font-weight: bold;
+            font-size: 1.2rem;
+            letter-spacing: 1px;
+        }
+        .content { padding: 20px; }
+        h1 { color: var(--maroon); margin: 5px 0; font-size: 1.8rem; font-family: 'Georgia', serif; }
+        .owner { color: #b45f06; font-weight: bold; margin-bottom: 10px; font-size: 1.1rem; }
+        
+        .store-reveal-img {
+            width: 100%;
+            height: auto;
+            max-height: 350px;
+            object-fit: contain;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            border: 2px solid var(--gold);
+        }
+
+        .item-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 8px;
+            margin: 15px 0;
+        }
+        .item { font-size: 0.75rem; font-weight: bold; color: #333; }
+        .item img {
+            width: 100%;
+            height: 75px;
+            object-fit: cover;
+            border-radius: 8px;
+            border: 1px solid var(--gold);
+        }
+
+        .details-box {
+            background: white;
+            border: 1px dashed var(--maroon);
+            padding: 12px;
+            border-radius: 10px;
+            margin: 15px 0;
+            line-height: 1.6;
+            font-size: 0.95rem;
+        }
+        .btn {
+            background: var(--maroon);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 50px;
+            font-weight: bold;
+            cursor: pointer;
+            width: 85%;
+            font-size: 1rem;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+        .hidden { display: none; }
+    </style>
+</head>
+<body>
+
+    <div class="card" id="step1">
+        <div class="header">॥ सस्नेह निमंत्रण ॥</div>
+        <div class="content">
+            <h2 style="color: var(--gold);">॥ श्री गणेशाय नम: ॥</h2>
+            <p style="font-size: 1.1rem; line-height: 1.7;">
+                <strong>"अक्षय तृतीया"</strong> च्या शुभ मुहूर्तावर आमच्या नवीन <strong>दुकानाचा</strong> शुभारंभ होत आहे.
+            </p>
+            <button class="btn" onclick="showInvite()">आमंत्रण उघडा</button>
+        </div>
+    </div>
+
+    <div class="card hidden" id="step2">
+        <div class="header">GRAND OPENING</div>
+        <div class="content">
+            <img src="image_3be5de.jpg" alt="Siya's Food's & General" class="store-reveal-img">
+
+            <h1>Siya's Food's & General</h1>
+            <div class="owner">प्रो.: स्नेहा अमोल राहणे</div>
+
+            <div class="item-grid">
+                <div class="item">Cakes 🎂<img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=200"></div>
+                <div class="item">Ice-cream 🍨<img src="https://images.unsplash.com/photo-1501443762994-82bd5dace89a?w=200"></div>
+                <div class="item">Paneer 🧀<img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=200"></div>
+                <div class="item">Juices 🧃<img src="https://images.unsplash.com/photo-1613478223719-2ab802602423?w=200"></div>
+                
+                <div class="item">Dry Fruits 😋<img src="dry_fruits.jpg"></div>
+                
+                <div class="item">Baking 🧁<img src="https://images.unsplash.com/photo-1550617931-e17a7b70dce2?w=200"></div>
+            </div>
+
+            <div class="details-box">
+                📅 <strong>रविवार, १९ एप्रिल २०२६</strong><br>
+                🕔 <strong>वेळ: सायंकाळी ५:०० वाजता</strong><br>
+                📍 <strong>पत्ता:</strong> राहणे किराणा स्टोअर समोर,<br> ब्राह्मणगाव रोड, लासलगाव.
+            </div>
+
+            <p style="font-size: 0.9rem;"><em>आपल्या स्नेहाची उपस्थिती आमचा उत्साह वाढवेल.</em></p>
+        </div>
+    </div>
+
+    <script>
+        function showInvite() {
+            document.getElementById('step1').classList.add('hidden');
+            document.getElementById('step2').classList.remove('hidden');
+        }
+    </script>
+
+</body>
+</html>
